@@ -13,4 +13,4 @@
 ## Uso de IA
 
 - **Pruebas JUnit (Fernando y Carlos), Claude Code con Claude Sonnet 5.5:** reorganizar el repositorio como proyecto Maven y escribir las pruebas a partir de los casos diseñados.
-- **Diseño de casos (Adrián y Aitana):** pendiente de indicar.
+- **Diseño de casos (Adrián y Aitana), ChatGPT (OpenAI, GPT-6):** resolución de dudas sobre las técnicas de testing y apoyo en los casos de prueba más complejos.
